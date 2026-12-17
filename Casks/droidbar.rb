@@ -1,6 +1,6 @@
 cask "droidbar" do
-  version "0.1.0"
-  sha256 "4415b52acc605ec901b46e5021f381c20f163b4f449a0481d0f01479298cf7be"
+  version "0.1.1"
+  sha256 "9bbd712cd16fee7a98e8fcaf61cdd3ae278dee653c27286adb1d663ffc36f306"
 
   url "https://github.com/hkrobotics/homebrew-tap/releases/download/droidbar-v#{version}/Droidbar-#{version}.zip"
   name "Droidbar"
@@ -19,9 +19,6 @@ cask "droidbar" do
   ]
 
   caveats <<~EOS
-    Droidbar is not notarized, so macOS blocks its first launch. Open it once,
-    then go to System Settings > Privacy & Security and click "Open Anyway".
-
     It needs adb. If you do not have the Android SDK installed:
       brew install --cask android-platform-tools
   EOS

@@ -24,4 +24,4 @@ Terminal dashboard for the home router (Apple Silicon Macs).
 brew install --cask hkrobotics/tap/droidbar
 ```
 
-Menu-bar app for connecting to and mirroring Android devices, and for starting emulators and simulators. Not notarized: on first launch, allow it under System Settings > Privacy & Security.
+Menu-bar app for connecting to and mirroring Android devices, and for starting emulators and simulators.
