@@ -1,6 +1,6 @@
 cask "droidbar" do
-  version "0.2.1"
-  sha256 "82f65e7d168b6aea8e98215d7aeb8cd2742d2e89d86f0fc317c401a7d801fc70"
+  version "0.2.2"
+  sha256 "dab8e87e47418e462a18a5448bd3aada58f2d3725a92fac5fd2e3180686de228"
 
   url "https://github.com/hkrobotics/homebrew-tap/releases/download/droidbar-v#{version}/Droidbar-#{version}.zip"
   name "Droidbar"
