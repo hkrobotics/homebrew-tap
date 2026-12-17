@@ -17,3 +17,11 @@ brew install hkrobotics/tap/router-dash
 ```
 
 Terminal dashboard for the home router (Apple Silicon Macs).
+
+## Droidbar
+
+```sh
+brew install --cask hkrobotics/tap/droidbar
+```
+
+Menu-bar app for connecting to and mirroring Android devices, and for starting emulators and simulators. Not notarized: on first launch, allow it under System Settings > Privacy & Security.
